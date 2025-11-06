@@ -1,0 +1,589 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: #fff;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Left section: logo + nav */
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #1e3932;
+  font-weight: bold;
+}
+
+/* Right section: user actions */
+.user-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.user-actions a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #1e3932;
+}
+
+.join-now {
+  background-color: transparent;
+  color: #1e3932;
+  padding: 0;
+  border-radius: 0;
+}
+.hero-banner {
+  background-color: #00754a;
+  color: white;
+  text-align: center;
+  padding: 30px 20px; /* reduced from 60px */
+}
+
+.hero-banner h1 {
+  font-size: 1.5rem; /* slightly smaller */
+  margin-bottom: 16px;
+}
+
+.order-btn {
+  background-color: white;
+  color: #00754a;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.user-actions button {
+  font-weight: bold;
+  border: none;
+  background-color: #1e3932; /* solid dark green */
+  color: white;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.user-actions button:hover {
+  background-color: #004c3f;
+}
+
+/* If you want "Join now" to stand out slightly */
+.join-now {
+  border: 1px solid #1e3932;
+}
+/* Promo Section Layout */
+.promo-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-top: 40px;
+}
+
+/* Left Side: Clean Image */
+.promo-image {
+  flex: 1;
+  min-height: 400px;
+}
+
+.promo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.promo-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.protein-badge {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* Right Side: Text content */
+.promo-text {
+  flex: 1;
+  background-color: #5c4033; /* Starbucks-style brown */
+  color: white;
+  padding: 40px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.promo-text h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.promo-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.learn-more {
+  color: white;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+/* Spacing from green hero section */
+.hero-banner + .promo-section {
+  margin-top: 40px;
+}
+.learn-more-btn {
+  background-color: white;
+  color: #5c4033;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: fit-content;
+}
+
+.learn-more-btn:hover {
+  background-color: #e0d6cf;
+}
+
+/* === Drinkware Promo Section === */
+.drinkware-section {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 60px;
+  background-color: #f8f8f8;
+  min-height: 400px;
+  align-items: stretch;
+}
+
+.drinkware-text {
+  flex: 1;
+  background-color: #5c4033;
+  color: white;
+  padding: 60px 40px; /* keep vertical spacing */
+  border-radius: 0; /* remove rounded edges for full-width look */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.drinkware-text h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.drinkware-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.drinkware-image {
+  flex: 1;
+}
+
+.drinkware-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 0; /* remove rounded edges */
+}
+
+/* Reuse existing button style */
+.learn-more-btn {
+  background-color: white;
+  color: #5c4033;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: fit-content;
+}
+
+.learn-more-btn:hover {
+  background-color: #e0d6cf;
+}
+
+/* === Rewards Promo Section === */
+.rewards-section {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 60px;
+  background-color: #f8f8f8;
+  min-height: 400px;
+  align-items: stretch; /* ensures both sides fill height */
+}
+.rewards-image {
+  flex: 1;
+}
+
+.rewards-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+}
+
+.rewards-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+}
+
+.rewards-text {
+  flex: 1;
+  background-color: #5c4033;
+  color: white;
+  padding: 60px 40px; /* matches previous sections */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 0; /* removes edge rounding for full-width look */
+}
+
+.rewards-text h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.rewards-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Button Styling */
+.join-order-btn {
+  background-color: white;
+  color: #5c4033;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: fit-content;
+}
+
+.join-order-btn:hover {
+  background-color: #e0d6cf;
+}
+/* === Nondairy Milk Promo Section === */
+.nondairy-section {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 60px;
+  background-color: #f8f8f8;
+  min-height: 400px;
+  align-items: stretch;
+}
+
+/* Left Side: Text */
+.nondairy-text {
+  flex: 1;
+  background-color: #5c4033;
+  color: white;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 0;
+}
+
+.nondairy-text h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.nondairy-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* CTA Button */
+.order-now-btn {
+  background-color: white;
+  color: #5c4033;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: fit-content;
+}
+
+.order-now-btn:hover {
+  background-color: #e0d6cf;
+}
+
+/* Right Side: Image */
+.nondairy-image {
+  flex: 1;
+}
+
+.nondairy-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+}
+
+/* === Disclaimer Section === */
+.disclaimer-section {
+  background-color: #f8f8f8;
+  padding: 60px 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.disclaimer-wrapper {
+  text-align: center;
+  max-width: 800px;
+}
+
+.disclaimer-wrapper p {
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.6;
+  margin: 0 auto;
+}
+
+.disclaimer-top {
+  margin-bottom: 24px;
+}
+
+.disclaimer-bottom {
+  margin-top: 0;
+}
+
+/*footer*/
+
+.footer-main {
+  background-color: #f9f9f9;
+  padding: 60px 40px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-column {
+  flex: 1 1 180px;
+  margin: 20px;
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  margin-bottom: 16px;
+  color: #000;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+}
+
+.footer-column ul li a:hover {
+  color: #000;
+}
+.footer-main {
+  border-top: 1px solid #ccc;
+}
+
+.starbucks-footer {
+  background-color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  border-top: 1px solid #ccc;
+}
+
+.social-icons {
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  margin: 0 8px;
+  display: inline-block;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.footer-links li {
+  margin: 6px 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Responsive Layouts */
+@media (max-width: 1200px) {
+  .container {
+    width: 95%;
+    padding: 0 20px;
+  }
+
+  .box-text {
+    padding: 32px 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  nav .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .nav-left ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-right {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .box .container,
+  .box-secondary .container {
+    flex-direction: column;
+  }
+
+  .box-text,
+  .box-img {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .box-img img {
+    width: 100%;
+    height: auto;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-column {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .box-text h1 {
+    font-size: 32px;
+  }
+
+  .box-text p {
+    font-size: 18px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-left ul li {
+    margin-left: 0;
+  }
+
+  .nav-right .location {
+    margin-right: 0;
+  }
+
+  .footer-column h4 {
+    font-size: 14px;
+  }
+
+  .footer-column ul li a {
+    font-size: 13px;
+  }
+
+  .copyright {
+    font-size: 11px;
+  }
+}
